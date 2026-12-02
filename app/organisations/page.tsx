@@ -72,10 +72,10 @@ const projects = [
     name: "IndiaHikes",
     who: "India's leading trekking organisation",
     logo: "/images/logo-indiahikes.jpeg",
-    goal: "Find stories that illustrate the company motto: Trekking Transforms Lives.",
+    goal: "Train trek leaders to find stories unfolding on the treks.",
     format: "Online · 90 min · 12 participants",
     img: "/images/Indiahikes-Showcase-1.png",
-    objective: "Teach IndiaHikes trek leaders to surface stories of transformation during and after each trek.",
+    objective: "Train trek leaders to surface stories that illustrate IndiaHikes motto - Trekking Transforms Lives.",
     approach: [
       "Helped trek leaders find their own stories of transformation on treks.",
       "Introduced prompts that encourage gentle reflections on the trek.",
@@ -87,7 +87,7 @@ const projects = [
       "A story prompt from the session was posted on Instagram, and over 100 trekkers commented with their stories, showcasing IndiaHikes' 'Trekking Transforms Lives' motto in action.",
     ],
     quote:
-      "The first thing that stood out for me was how you had tailored the workshop for us! This wasn't just another template session that you would conduct for anyone else. Each element of the session, from the self introduction, to the prompts, the reflections and the discussion in the breakout room (right up to the proposal document!) was designed for IndiaHikes.",
+      "Immediately after the session I had the opportunity to lead a trek and I actually used this [story prompts and questions] with my team - it worked like a charm. It helped me get to know my team at a deeper level and actually brought us closer.",
     by: "Ramon Rajan, L&D Lead, IndiaHikes",
   },
   {
@@ -108,7 +108,7 @@ const projects = [
       "After the session, participants continued swapping more food stories, showing interest in each other's experiences and building deeper connections.",
     ],
     quote:
-      "…we asked Niharika to facilitate a storytelling session… The session blended seamlessly into the larger event and left participants feeling energised, and more connected to one another.",
+      "The session blended seamlessly into the larger event and left participants feeling energised, and more connected to one another.",
     by: "Tanvi Tilve, Founder, The MixedBag Company",
   },
   {
@@ -130,7 +130,7 @@ const projects = [
       "Most participants joined a group created by Vatavriksha to bring the community together.",
     ],
     quote:
-      "The evening at Vatavriksha began with some reservation, as a storytelling workshop was not something we had done before in our yoga space. Our audience was curious but also a bit diffident but Niharika did a great job of putting them at ease and drawing out their stories… We knew the workshop was a success when we had to ask people to leave as it was time to shut the studio.",
+      "We knew the workshop was a success when we had to ask people to leave as it was time to shut the studio.",
     by: "Shilpa Padmanabhan, Founder, Vatavriksha",
   },
 ];
