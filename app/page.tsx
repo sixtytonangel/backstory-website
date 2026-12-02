@@ -14,7 +14,7 @@ const reasons = [
       "Looking back at moments from our lives as stories gives us perspective.",
     ],
     card: "border border-line bg-panel text-cream",
-    num: "text-ember",
+    num: "text-cream",
   },
   {
     n: "02",
@@ -24,7 +24,7 @@ const reasons = [
       "When we tell a story from our lives, we often hear one in return.",
     ],
     card: "bg-ember text-ink",
-    num: "text-cream",
+    num: "text-ink",
   },
   {
     n: "03",
