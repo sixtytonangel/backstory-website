@@ -10,7 +10,6 @@ const reasons = [
     n: "01",
     title: "To reflect",
     lines: [
-      "Stories help us make sense of the world.",
       "Looking back at moments from our lives as stories gives us perspective.",
     ],
     card: "border border-line bg-panel text-cream",
@@ -20,7 +19,6 @@ const reasons = [
     n: "02",
     title: "To connect",
     lines: [
-      "The shortest distance between two people is a story.",
       "When we tell a story from our lives, we often hear one in return.",
     ],
     card: "bg-ember text-ink",
@@ -30,7 +28,6 @@ const reasons = [
     n: "03",
     title: "To learn the craft",
     lines: [
-      "Our intuition for storytelling builds with practice.",
       "We learn what lands by telling our stories and observing how people listen.",
     ],
     card: "bg-sun text-ink",
@@ -154,7 +151,7 @@ export default function Home() {
                 <p className={`font-display text-[26px] font-bold leading-none ${r.num}`}>{r.n}</p>
                 <h3 className="mb-2 mt-3 font-display text-[22px] font-semibold leading-[1.25]">{r.title}</h3>
                 {r.lines.map((l, i) => (
-                  <p key={i} className={i === 0 ? "font-semibold" : "mt-2"}>
+                  <p key={i} className={i > 0 ? "mt-2" : undefined}>
                     {l}
                   </p>
                 ))}
