@@ -20,8 +20,8 @@ const formats: Offer[] = [
     text: [
       "An introduction to the what, why and how of telling stories from our lives. Relatable, personal stories are broken down to reveal a simple storytelling structure. Interactive elements help students start spotting stories in their own lives, and leave them inspired to shape and share stories that matter to them.",
     ],
-    card: "bg-cream text-ink",
-    accent: "text-[#9c4320]",
+    card: "border border-line bg-panel text-cream",
+    accent: "text-ember",
   },
   {
     title: "Workshops",

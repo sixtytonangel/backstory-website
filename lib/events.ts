@@ -42,6 +42,15 @@ export const events: EventItem[] = [
     past: true,
   },
   {
+    date: "Sat 1 Aug 2026",
+    title: "Pet Zine Workshop",
+    meta: "Workshop · Wong Chuk Hang",
+    href: "https://www.eventbrite.hk/e/pet-zine-workshop-tickets-1992714691284",
+    img: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187788835%2F2778646269671%2F1%2Foriginal.20260628-112912?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.438&fp-y=0.517&s=f95885f0f5c789eb129ee4bc57b5bbdf",
+    alt: "Pet Zine Workshop event banner",
+    past: true,
+  },
+  {
     date: "Sun 5 Jul 2026",
     title: "Storytelling Workshop: Love Letters",
     meta: "Writing workshop · Online",

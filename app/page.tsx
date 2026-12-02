@@ -13,8 +13,8 @@ const reasons = [
       "Stories help us make sense of the world.",
       "Looking back at moments from our lives as stories gives us perspective.",
     ],
-    card: "bg-cream",
-    num: "text-[#9c4320]",
+    card: "border border-line bg-panel text-cream",
+    num: "text-ember",
   },
   {
     n: "02",
@@ -23,7 +23,7 @@ const reasons = [
       "The shortest distance between two people is a story.",
       "When we tell a story from our lives, we often hear one in return.",
     ],
-    card: "bg-ember",
+    card: "bg-ember text-ink",
     num: "text-cream",
   },
   {
@@ -33,7 +33,7 @@ const reasons = [
       "Our intuition for storytelling builds with practice.",
       "Our life experiences give us material, and our conversations give us opportunities to practise.",
     ],
-    card: "bg-sun",
+    card: "bg-sun text-ink",
     num: "text-ink",
   },
 ];
@@ -104,7 +104,7 @@ export default function Home() {
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
-                  href="/organisations"
+                  href="#programs"
                   className="inline-flex min-h-[48px] items-center rounded-md bg-ember px-6 font-display text-[15px] font-semibold text-ink transition-opacity hover:opacity-90"
                 >
                   Explore Programs
@@ -148,7 +148,7 @@ export default function Home() {
           </h2>
           <div className="mt-8 grid gap-5 md:grid-cols-3">
             {reasons.map((r) => (
-              <article key={r.n} className={`${r.card} rounded-xl p-7 text-ink`}>
+              <article key={r.n} className={`${r.card} rounded-xl p-7`}>
                 <p className={`font-display text-[26px] font-bold leading-none ${r.num}`}>{r.n}</p>
                 <h3 className="mb-2 mt-3 font-display text-[22px] font-semibold leading-[1.25]">{r.title}</h3>
                 {r.lines.map((l, i) => (

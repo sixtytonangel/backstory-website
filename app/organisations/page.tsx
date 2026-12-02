@@ -17,10 +17,10 @@ const offers: Offer[] = [
     goodFor: "Onboarding, team building, wellness events, leadership gatherings, lunch and learns.",
     text: [
       "A roundtable of facilitated conversations that surface stories. Prompts can be open-ended, thematic (Baby Steps, Fresh Starts, Epic Fails), or tailored to your context (e.g. for IndiaHikes: experiences connecting people to the mountains).",
-      "People break the ice, learn new things about each other and find threads they didn't know connected them. They start putting a story lens on new experiences, filing them away to pull on when it matters.",
+      "People break the ice, learn new things about each other and find threads they didn't know connected them. They walk away with a new lens: every experience is a story in the making.",
     ],
-    card: "bg-cream text-ink",
-    accent: "text-[#9c4320]",
+    card: "border border-line bg-panel text-cream",
+    accent: "text-ember",
   },
   {
     title: "Workshops",
@@ -60,7 +60,7 @@ const offers: Offer[] = [
     goodFor:
       "Leaders preparing to speak, and speakers for your events.",
     text: [
-      "For a keynote, town hall, presentation or performance where your words need to connect with the room. We'll find and weave in stories that bring listeners with you and make your message land.",
+      "For a keynote, town hall or presentation where your words need to connect with the room. Together we find the stories that bring listeners with you and make your message land.",
     ],
     card: "bg-panel text-cream border border-line",
     accent: "text-sun",
@@ -72,7 +72,7 @@ const projects = [
     name: "IndiaHikes",
     who: "India's leading trekking organisation",
     logo: "/images/logo-indiahikes.jpeg",
-    goal: "Find stories that illustrate the company motto: Trekking Transforms Life.",
+    goal: "Find stories that illustrate the company motto: Trekking Transforms Lives.",
     format: "Online · 90 min · 12 participants",
     img: "/images/Indiahikes-Showcase-1.png",
     objective: "Teach IndiaHikes trek leaders to surface stories of transformation during and after each trek.",
