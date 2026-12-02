@@ -4,7 +4,7 @@ const partners: { name: string; logo?: string }[] = [
   { name: "Renaissance College" },
   { name: "Po Leung Kuk Centenary College" },
   { name: "PressStart Academy" },
-  { name: "Indiahikes", logo: "/images/logo-indiahikes.jpeg" },
+  { name: "IndiaHikes", logo: "/images/logo-indiahikes.jpeg" },
   { name: "The MixedBag Company", logo: "/images/logo-mixedbag.avif" },
   { name: "Vatavriksha", logo: "/images/logo-vatavriksha.jpg" },
   { name: "Hong Kong International Literary Festival" },

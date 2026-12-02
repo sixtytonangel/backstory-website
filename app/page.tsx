@@ -31,7 +31,7 @@ const reasons = [
     title: "To learn the craft",
     lines: [
       "Our intuition for storytelling builds with practice.",
-      "Stories that matter to us are a great place to start.",
+      "Our life experiences give us material, and our conversations give us opportunities to practise.",
     ],
     card: "bg-sun",
     num: "text-ink",
@@ -104,13 +104,13 @@ export default function Home() {
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
-                  href="#programs"
+                  href="/organisations"
                   className="inline-flex min-h-[48px] items-center rounded-md bg-ember px-6 font-display text-[15px] font-semibold text-ink transition-opacity hover:opacity-90"
                 >
                   Explore Programs
                 </a>
                 <a
-                  href="#events"
+                  href="/events"
                   className="inline-flex min-h-[48px] items-center rounded-md bg-sun px-6 font-display text-[15px] font-semibold text-ink transition-opacity hover:opacity-90"
                 >
                   Join Events

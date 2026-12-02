@@ -16,7 +16,7 @@ const offers: Offer[] = [
     length: "90 minutes",
     goodFor: "Onboarding, team building, wellness events, leadership gatherings, lunch and learns.",
     text: [
-      "A roundtable of facilitated conversations that surface stories. Prompts can be open-ended, thematic (Baby Steps, Fresh Starts, Epic Fails), or tailored to your context (e.g. for Indiahikes: experiences connecting people to the mountains).",
+      "A roundtable of facilitated conversations that surface stories. Prompts can be open-ended, thematic (Baby Steps, Fresh Starts, Epic Fails), or tailored to your context (e.g. for IndiaHikes: experiences connecting people to the mountains).",
       "People break the ice, learn new things about each other and find threads they didn't know connected them. They start putting a story lens on new experiences, filing them away to pull on when it matters.",
     ],
     card: "bg-cream text-ink",
@@ -24,7 +24,7 @@ const offers: Offer[] = [
   },
   {
     title: "Workshops",
-    length: "Starting at 3 hours",
+    length: "Starting at 2 hours",
     goodFor:
       "Communication, leadership, manager and mentor training; sales and marketing teams discovering the stories that already exist.",
     parts: [
@@ -45,7 +45,7 @@ const offers: Offer[] = [
   },
   {
     title: "Talks and keynotes",
-    length: "20 to 40 minutes",
+    length: "5 to 40 minutes",
     goodFor:
       "Kicking off offsites and onsites, DE&I events, community programmes, onboarding and orientations.",
     text: [
@@ -60,7 +60,7 @@ const offers: Offer[] = [
     goodFor:
       "Leaders preparing to speak, and speakers for your events.",
     text: [
-      "For a keynote, town hall, presentation or performance where your story needs to connect with the room. Also offered to Creative Mornings Hong Kong speakers.",
+      "For a keynote, town hall, presentation or performance where your words need to connect with the room. We'll find and weave in stories that bring listeners with you and make your message land.",
     ],
     card: "bg-panel text-cream border border-line",
     accent: "text-sun",
@@ -69,25 +69,26 @@ const offers: Offer[] = [
 
 const projects = [
   {
-    name: "Indiahikes",
+    name: "IndiaHikes",
     who: "India's leading trekking organisation",
     logo: "/images/logo-indiahikes.jpeg",
     goal: "Find stories that illustrate the company motto: Trekking Transforms Life.",
     format: "Online · 90 min · 12 participants",
     img: "/images/Indiahikes-Showcase-1.png",
+    objective: "Teach IndiaHikes trek leaders to surface stories of transformation during and after each trek.",
     approach: [
-      "Integrating stories in personal introductions before the trek.",
-      "Introducing techniques to bring out stories in conversations during the trek.",
-      "Covering techniques for reflections at the end of the trek that invite stories.",
+      "Helped trek leaders find their own stories of transformation on treks.",
+      "Introduced prompts that encourage gentle reflections on the trek.",
+      "Practised techniques for inviting reflections and stories during debriefings after the trek.",
     ],
     outcomes: [
-      "Trek leaders crafted personal stories to use in their introductions with trekkers.",
+      "Each trek leader crafted a story about their connection to the mountains, to use in their introductions on the trek.",
       "Each leader left with a bank of story prompts for richer conversations on the trail.",
-      "A story prompt from the session was turned into an Instagram post to which 100+ trekkers responded with stories showcasing Indiahikes' motto in action.",
+      "A story prompt from the session was posted on Instagram, and over 100 trekkers commented with their stories, showcasing IndiaHikes' 'Trekking Transforms Lives' motto in action.",
     ],
     quote:
-      "The first thing that stood out for me was how you had tailored the workshop for us! This wasn't just another template session that you would conduct for anyone else. Each element of the session, from the self introduction, to the prompts, the reflections and the discussion in the breakout room (right up to the proposal document!) was designed for Indiahikes.",
-    by: "Rajan, Experience Leader, Indiahikes",
+      "The first thing that stood out for me was how you had tailored the workshop for us! This wasn't just another template session that you would conduct for anyone else. Each element of the session, from the self introduction, to the prompts, the reflections and the discussion in the breakout room (right up to the proposal document!) was designed for IndiaHikes.",
+    by: "Rajan, L&D Lead, IndiaHikes",
   },
   {
     name: "The MixedBag Company",
@@ -96,14 +97,15 @@ const projects = [
     goal: "Enable cross-divisional employees to mingle meaningfully at a team building cook-off.",
     format: "In-person · 60 min · ~60 participants",
     img: "/images/Mixedbag-showcase-1.png",
+    objective: "At a large company-wide cook-off, facilitate organic connections between siloed employees.",
     approach: [
       "Niharika shared an entertaining story about her lunch box.",
-      "Invited others to share stories through food related prompts in line with the event theme.",
-      "Encouraged dialogue on the stories by facilitating questions from listeners.",
+      "Facilitated conversations on food-related prompts in line with the event's theme.",
+      "Surfaced stories through dialogues between employees.",
     ],
     outcomes: [
-      "Even those who seemed shy and reluctant to participate at first shared stories.",
-      "After the session, participants continued swapping stories.",
+      "Even those who seemed shy and reluctant to participate at first eagerly shared stories.",
+      "After the session, participants continued swapping more food stories, showing interest in each other's experiences and building deeper connections.",
     ],
     quote:
       "…we asked Niharika to facilitate a storytelling session… The session blended seamlessly into the larger event and left participants feeling energised, and more connected to one another.",
@@ -116,8 +118,9 @@ const projects = [
     goal: "Introduce the space to wellness practitioners in the city and build a community.",
     format: "In-person · 90 min · 10 participants",
     img: "/images/Vatavriksha-Showcase-1.png",
+    objective: "Build a connection to the space and to each other.",
     approach: [
-      "Group exercises to identify people who are part of their support network.",
+      "Prompted stories reflecting on their support networks.",
       "Writing exercises to bring to life a key moment of finding support.",
       "Story shaping and sharing.",
     ],
@@ -238,6 +241,12 @@ export default function Organisations() {
                           →
                         </span>
                       </summary>
+                      <div className="mt-5">
+                        <h4 className="font-display text-[14px] font-semibold uppercase tracking-[0.08em] text-ember">
+                          Objective
+                        </h4>
+                        <p className="mt-2 text-[16px]">{p.objective}</p>
+                      </div>
                       <div className="mt-5 grid gap-6 sm:grid-cols-2">
                         <div>
                           <h4 className="font-display text-[14px] font-semibold uppercase tracking-[0.08em] text-ember">
