@@ -63,19 +63,21 @@ const programs = [
 
 const quotes = [
   {
+    text: "It helped me get to know my team at a deeper level and actually brought us closer.",
+    name: "Ramon Rajan",
+    role: "L&D Lead, IndiaHikes",
+    href: "/organisations#indiahikes",
+  },
+  {
     text: "Her facilitation was thoughtful, inclusive, and engaging, making storytelling feel natural rather than performative.",
     name: "Tanvi Tilve",
     role: "Founder, The MixedBag Company",
+    href: "/organisations#mixedbag-company",
   },
   {
-    text: "She instantly grabbed their attention and engaged their interest. The activities were thoughtful and challenging yet accessible.",
+    text: "The students were highly engaged throughout the workshop and each came away with interesting material to work with. We definitely plan to get her to come back!!",
     name: "Juliette",
     role: "Teacher, Canadian International School",
-  },
-  {
-    text: "She listened, asked questions, was able to identify themes, connect ideas, and provide a narrative arc to the jumble of ideas I threw at her.",
-    name: "Shamima Yasmine",
-    role: "Creative Mornings speaker",
   },
 ];
 
@@ -311,6 +313,14 @@ export default function Home() {
                 </blockquote>
                 <figcaption className="mt-4 text-[15px] text-muted">
                   <strong className={i % 2 === 0 ? "text-ember" : "text-sun"}>{q.name}</strong>, {q.role}
+                  {q.href && (
+                    <Link
+                      href={q.href}
+                      className="mt-2 block font-display font-semibold text-cream underline underline-offset-4 hover:text-sun"
+                    >
+                      See the project →
+                    </Link>
+                  )}
                 </figcaption>
               </figure>
             ))}

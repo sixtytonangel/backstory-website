@@ -88,7 +88,7 @@ const projects = [
     ],
     quote:
       "The first thing that stood out for me was how you had tailored the workshop for us! This wasn't just another template session that you would conduct for anyone else. Each element of the session, from the self introduction, to the prompts, the reflections and the discussion in the breakout room (right up to the proposal document!) was designed for IndiaHikes.",
-    by: "Rajan, L&D Lead, IndiaHikes",
+    by: "Ramon Rajan, L&D Lead, IndiaHikes",
   },
   {
     name: "The MixedBag Company",
@@ -204,7 +204,8 @@ export default function Organisations() {
               {projects.map((p) => (
                 <article
                   key={p.name}
-                  className="flex flex-wrap gap-8 overflow-hidden rounded-xl border border-line bg-panel p-6 sm:p-8"
+                  id={p.name.toLowerCase().replace(/^the /, "").replace(/[^a-z0-9]+/g, "-")}
+                  className="scroll-mt-24 flex flex-wrap gap-8 overflow-hidden rounded-xl border border-line bg-panel p-6 sm:p-8"
                 >
                   <div className="min-w-0 flex-[1_1_280px]">
                     <img
