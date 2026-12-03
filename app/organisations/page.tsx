@@ -140,36 +140,14 @@ export default function Organisations() {
     <>
       <Navbar />
       <main className="overflow-hidden">
-        {/* Intro */}
+        {/* Intro image */}
         <section className="relative">
           <div
             aria-hidden="true"
             className="absolute -right-32 -top-32 h-[200px] w-[200px] rounded-full bg-ember md:h-[280px] md:w-[280px]"
           />
-          <div className="relative mx-auto flex max-w-[1200px] flex-wrap items-center gap-12 px-4 pb-16 pt-12 sm:px-6 md:pb-20 md:pt-16">
-            <div className="min-w-0 flex-[1_1_440px]">
-              <h1 className="font-display text-[32px] font-semibold leading-[1.15] tracking-[-0.02em] sm:text-[40px]">
-                Our stories connect us.
-              </h1>
-              <p className="mt-5 max-w-[560px] font-display text-[20px] font-light">
-                Everyone has stories to tell.
-              </p>
-              <div className="mt-8 flex flex-wrap gap-3">
-                <a
-                  href="#contact"
-                  className="inline-flex min-h-[48px] items-center rounded-md bg-ember px-6 font-display text-[15px] font-semibold text-ink transition-opacity hover:opacity-90"
-                >
-                  Plan a session
-                </a>
-                <a
-                  href="#projects"
-                  className="inline-flex min-h-[48px] items-center rounded-md border-[1.5px] border-cream/60 px-6 font-display text-[15px] font-semibold text-cream transition-colors hover:border-cream"
-                >
-                  See featured projects
-                </a>
-              </div>
-            </div>
-            <div className="relative min-w-0 flex-[1_1_380px]">
+          <div className="relative mx-auto max-w-[1200px] px-4 pb-14 pt-10 sm:px-6 md:pb-16 md:pt-14">
+            <div className="relative">
               <div
                 aria-hidden="true"
                 className="absolute -bottom-10 -left-10 h-[170px] w-[170px] rounded-full bg-sun"
@@ -177,7 +155,7 @@ export default function Organisations() {
               <img
                 src="/images/workshop-feast-story-swap.jpg"
                 alt="A circle of people swapping stories at a workshop"
-                className="relative block aspect-[4/3] w-full rounded-xl object-cover"
+                className="relative block aspect-[4/3] w-full rounded-xl object-cover md:aspect-[21/9]"
               />
             </div>
           </div>
@@ -185,9 +163,9 @@ export default function Organisations() {
 
         {/* Ways to work together */}
         <section className="mx-auto max-w-[1200px] px-4 pb-16 sm:px-6 md:pb-20">
-          <h2 className="font-display text-[26px] font-semibold tracking-[-0.01em] md:text-[30px]">
+          <h1 className="font-display text-[26px] font-semibold tracking-[-0.01em] md:text-[30px]">
             Ways to work together
-          </h2>
+          </h1>
           <p className="mt-1 font-display text-[17px] font-light text-cream/90">
             Pick what fits your people and your occasion.
           </p>
