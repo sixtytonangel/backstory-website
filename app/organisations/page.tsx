@@ -7,7 +7,7 @@ import OfferCards, { type Offer } from "@/components/OfferCards";
 export const metadata: Metadata = {
   title: "For organisations | Backstory",
   description:
-    "Story circles, workshops, talks and 1:1 coaching. A real story, told well, brings people closer.",
+    "Story circles, workshops, talks and 1:1 coaching. Our stories connect us.",
 };
 
 const offers: Offer[] = [
@@ -149,7 +149,7 @@ export default function Organisations() {
           <div className="relative mx-auto flex max-w-[1200px] flex-wrap items-center gap-12 px-4 pb-16 pt-12 sm:px-6 md:pb-20 md:pt-16">
             <div className="min-w-0 flex-[1_1_440px]">
               <h1 className="font-display text-[32px] font-semibold leading-[1.15] tracking-[-0.02em] sm:text-[40px]">
-                A real story, told well, brings people closer.
+                Our stories connect us.
               </h1>
               <p className="mt-5 max-w-[560px] font-display text-[20px] font-light">
                 We create spaces for stories to emerge.
