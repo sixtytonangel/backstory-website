@@ -13,6 +13,9 @@ export type Offer = {
   parts?: OfferPart[];
   card: string;
   accent: string;
+  // Optional photo, shown at the start of the row on desktop only.
+  img?: string;
+  alt?: string;
 };
 
 // Rows by default (Organisations). Passing `columns` keeps the card grid (Schools).
@@ -39,7 +42,15 @@ function OfferRows({ offers }: { offers: Offer[] }) {
         const panelId = `offer-panel-${i}`;
         return (
           <article key={o.title} className={`${o.card} rounded-xl p-6 sm:p-8`}>
-            <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_auto] md:items-center md:gap-8">
+            <div className="md:flex md:items-center md:gap-8">
+            {o.img && (
+              <img
+                src={o.img}
+                alt={o.alt ?? ""}
+                className="hidden aspect-[4/3] w-[220px] shrink-0 rounded-lg object-cover md:block lg:w-[260px]"
+              />
+            )}
+            <div className="grid min-w-0 flex-1 gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_auto] md:items-center md:gap-8">
               <div>
                 <h3 className={`font-display text-[22px] font-semibold ${o.accent}`}>{o.title}</h3>
                 <p className="mt-1 font-display text-[15px] font-semibold opacity-80">{o.length}</p>
@@ -65,6 +76,7 @@ function OfferRows({ offers }: { offers: Offer[] }) {
                   ▼
                 </span>
               </button>
+            </div>
             </div>
 
             {isOpen && (

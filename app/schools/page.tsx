@@ -20,8 +20,10 @@ const formats: Offer[] = [
     text: [
       "An introduction to the what, why and how of telling stories from our lives. Relatable, personal stories are broken down to reveal a simple storytelling structure. Interactive elements help students start spotting stories in their own lives, and leave them inspired to shape and share stories that matter to them.",
     ],
-    card: "border border-line bg-panel text-cream",
+    card: "border border-line border-l-[6px] border-l-ember bg-panel text-cream",
     accent: "text-ember",
+    img: "/images/schools-talk.jpg",
+    alt: "Niharika giving her Seeds to Stories talk to a full school hall",
   },
   {
     title: "Workshops",
@@ -41,8 +43,10 @@ const formats: Offer[] = [
         text: "Explores the idea of an artist's voice and invites students to notice and develop their own. A moderated discussion on what voice means, then exercises that reveal their voice across different forms of expression: spoken, written, visual. It ends with reflections on their own voice and ways to keep exploring it in their existing projects. A chance to build creative confidence and instincts, especially important in the AI era.",
       },
     ],
-    card: "bg-ember text-ink",
-    accent: "text-ink",
+    card: "border border-line border-l-[6px] border-l-sun bg-panel text-cream",
+    accent: "text-sun",
+    img: "/images/schools-workshop-1.jpg",
+    alt: "Niharika helping students write their stories in a workshop",
   },
   {
     title: "Longer programmes",
@@ -51,8 +55,10 @@ const formats: Offer[] = [
     text: [
       "Multi-session courses that end in a show. Storytelling and creative writing are also taught in ECA programmes with PressStart Academy.",
     ],
-    card: "bg-sun text-ink",
-    accent: "text-ink",
+    card: "border border-line border-l-[6px] border-l-ember bg-panel text-cream",
+    accent: "text-ember",
+    img: "/images/schools-workshop-2.jpg",
+    alt: "A student sharing a story with the group during a talk",
   },
 ];
 
@@ -145,8 +151,8 @@ export default function Schools() {
           <h2 className="font-display text-[26px] font-semibold tracking-[-0.01em] md:text-[30px]">
             Ways to work together
           </h2>
-          <OfferCards offers={formats} columns={3} />
-          <div className="mt-5 grid gap-4 sm:grid-cols-3">
+          <OfferCards offers={formats} />
+          <div className="mt-5 grid gap-4 sm:grid-cols-3 md:hidden">
             {strip.map((s) => (
               <img
                 key={s.src}
