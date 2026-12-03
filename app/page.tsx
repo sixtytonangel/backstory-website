@@ -38,9 +38,9 @@ const reasons = [
 const programs = [
   {
     title: "For organisations",
-    text: "Story circles, workshops and talks that build storytelling skills and a sense of community at work.",
+    text: "Storytelling that brings people closer.",
     href: "/organisations",
-    cta: "Explore programs for organisations",
+    cta: "Explore",
     img: "/images/program-organisations.jpg",
     alt: "Workshop participants raising their hands",
     dot: "bg-ember",
@@ -48,9 +48,9 @@ const programs = [
   },
   {
     title: "For schools",
-    text: "Talks, workshops and competitions that help students discover their personal stories and build creative confidence.",
+    text: "Storytelling that builds creative confidence.",
     href: "/schools",
-    cta: "Explore programs for schools",
+    cta: "Explore",
     img: "/images/program-schools.jpg",
     alt: "A student sharing a story with the group during a school talk",
     dot: "bg-sun",
