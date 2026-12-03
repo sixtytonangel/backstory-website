@@ -26,7 +26,7 @@ const reasons = [
     n: "03",
     title: "To learn the craft",
     lines: [
-      "We learn what lands by telling our stories and observing how people listen.",
+      "We sharpen our storytelling instincts by telling the stories we know best: our own.",
     ],
     card: "bg-sun text-ink",
   },
