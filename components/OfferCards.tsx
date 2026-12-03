@@ -27,7 +27,7 @@ export default function OfferCards({
 
   return (
     <div
-      className={`mt-8 grid items-start gap-5 md:grid-cols-2 ${columns === 3 ? "lg:grid-cols-3" : ""}`}
+      className={`mt-8 grid gap-5 md:grid-cols-2 ${columns === 3 ? "lg:grid-cols-3" : ""}`}
     >
       {offers.map((o, i) => {
         const isOpen = !!open[i];
@@ -83,7 +83,7 @@ export default function OfferCards({
               onClick={() => toggle(i)}
               aria-expanded={isOpen}
               aria-controls={panelId}
-              className="mt-5 inline-flex items-center gap-2 self-start font-display text-[15px] font-semibold underline underline-offset-4"
+              className="mt-auto inline-flex items-center gap-2 self-start pt-5 font-display text-[15px] font-semibold underline underline-offset-4"
             >
               {isOpen ? "Show less" : "Read more"}
               <span aria-hidden="true" className={`text-[11px] transition-transform ${isOpen ? "rotate-180" : ""}`}>
