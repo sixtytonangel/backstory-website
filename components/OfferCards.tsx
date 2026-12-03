@@ -50,7 +50,7 @@ function OfferRows({ offers }: { offers: Offer[] }) {
                 className="hidden aspect-[4/3] w-[220px] shrink-0 rounded-lg object-cover md:block lg:w-[260px]"
               />
             )}
-            <div className="grid min-w-0 flex-1 gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_auto] md:items-center md:gap-8">
+            <div className="grid min-w-0 flex-1 gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)_auto] lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1.6fr)_auto] md:items-center md:gap-8">
               <div>
                 <h3 className={`font-display text-[22px] font-semibold ${o.accent}`}>{o.title}</h3>
                 <p className="mt-1 font-display text-[15px] font-semibold opacity-80">{o.length}</p>
