@@ -35,8 +35,8 @@ export default function OfferCards({
           <article key={o.title} className={`${o.card} rounded-xl p-6 sm:p-8`}>
             <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_auto] md:items-center md:gap-8">
               <div>
-                <h3 className="font-display text-[22px] font-semibold">{o.title}</h3>
-                <p className={`mt-1 font-display text-[15px] font-semibold ${o.accent}`}>{o.length}</p>
+                <h3 className={`font-display text-[22px] font-semibold ${o.accent}`}>{o.title}</h3>
+                <p className="mt-1 font-display text-[15px] font-semibold opacity-80">{o.length}</p>
               </div>
               <div className="text-[16px]">
                 {o.summary && <p>{o.summary}</p>}
