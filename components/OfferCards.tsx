@@ -15,9 +15,10 @@ export type Offer = {
   accent: string;
 };
 
+// Full-width rows. Collapsed: title and length on the left, summary in the
+// middle, Read more on the right. Expanded: details open across the full row.
 export default function OfferCards({
   offers,
-  columns = 2,
 }: {
   offers: Offer[];
   columns?: 2 | 3;
@@ -26,28 +27,44 @@ export default function OfferCards({
   const toggle = (i: number) => setOpen((o) => ({ ...o, [i]: !o[i] }));
 
   return (
-    <div
-      className={`mt-8 grid gap-5 md:grid-cols-2 ${columns === 3 ? "lg:grid-cols-3" : ""}`}
-    >
+    <div className="mt-8 flex flex-col gap-4">
       {offers.map((o, i) => {
         const isOpen = !!open[i];
         const panelId = `offer-panel-${i}`;
         return (
-          <article key={o.title} className={`${o.card} flex flex-col rounded-xl p-7 sm:p-8`}>
-            <h3 className="font-display text-[22px] font-semibold">{o.title}</h3>
-            <p className={`mt-1 font-display text-[15px] font-semibold ${o.accent}`}>{o.length}</p>
-            {o.summary && <p className="mt-3 text-[16px]">{o.summary}</p>}
-            {o.goodFor && (
-              <p className="mt-3 text-[16px]">
-                <strong className="font-semibold">Good for: </strong>
-                {o.goodFor}
-              </p>
-            )}
+          <article key={o.title} className={`${o.card} rounded-xl p-6 sm:p-8`}>
+            <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_auto] md:items-center md:gap-8">
+              <div>
+                <h3 className="font-display text-[22px] font-semibold">{o.title}</h3>
+                <p className={`mt-1 font-display text-[15px] font-semibold ${o.accent}`}>{o.length}</p>
+              </div>
+              <div className="text-[16px]">
+                {o.summary && <p>{o.summary}</p>}
+                {o.goodFor && (
+                  <p className={o.summary ? "mt-2" : undefined}>
+                    <strong className="font-semibold">Good for: </strong>
+                    {o.goodFor}
+                  </p>
+                )}
+              </div>
+              <button
+                type="button"
+                onClick={() => toggle(i)}
+                aria-expanded={isOpen}
+                aria-controls={panelId}
+                className="inline-flex items-center gap-2 self-start whitespace-nowrap font-display text-[15px] font-semibold underline underline-offset-4 md:self-center"
+              >
+                {isOpen ? "Show less" : "Read more"}
+                <span aria-hidden="true" className={`text-[11px] transition-transform ${isOpen ? "rotate-180" : ""}`}>
+                  ▼
+                </span>
+              </button>
+            </div>
 
             {isOpen && (
-              <div id={panelId} className="mt-5 border-t border-current/20 pt-5">
+              <div id={panelId} className="mt-6 border-t border-current/20 pt-6">
                 {o.parts ? (
-                  <div className="space-y-4">
+                  <div className={`grid gap-4 ${o.parts.length > 1 ? "md:grid-cols-2" : ""} ${o.parts.length > 2 ? "lg:grid-cols-3" : ""}`}>
                     {o.parts.map((p) => (
                       <div key={p.title} className="rounded-lg bg-black/10 p-5">
                         <h4 className="font-display text-[18px] font-semibold">{p.title}</h4>
@@ -63,7 +80,7 @@ export default function OfferCards({
                     ))}
                   </div>
                 ) : (
-                  <div className="space-y-3 text-[16px]">
+                  <div className="max-w-[760px] space-y-3 text-[16px]">
                     {o.text?.map((t, k) => (
                       <p key={k}>{t}</p>
                     ))}
@@ -71,25 +88,12 @@ export default function OfferCards({
                 )}
                 <a
                   href="#contact"
-                  className="mt-5 inline-flex min-h-[44px] items-center rounded-md border-[1.5px] border-current px-5 font-display text-[15px] font-semibold transition-opacity hover:opacity-80"
+                  className="mt-6 inline-flex min-h-[44px] items-center rounded-md border-[1.5px] border-current px-5 font-display text-[15px] font-semibold transition-opacity hover:opacity-80"
                 >
                   Find out more
                 </a>
               </div>
             )}
-
-            <button
-              type="button"
-              onClick={() => toggle(i)}
-              aria-expanded={isOpen}
-              aria-controls={panelId}
-              className="mt-auto inline-flex items-center gap-2 self-start pt-5 font-display text-[15px] font-semibold underline underline-offset-4"
-            >
-              {isOpen ? "Show less" : "Read more"}
-              <span aria-hidden="true" className={`text-[11px] transition-transform ${isOpen ? "rotate-180" : ""}`}>
-                ▼
-              </span>
-            </button>
           </article>
         );
       })}
