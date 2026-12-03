@@ -19,7 +19,7 @@ const offers: Offer[] = [
       "A roundtable of facilitated conversations that surface stories. Prompts can be open-ended, thematic (Baby Steps, Fresh Starts, Epic Fails), or tailored to your context (e.g. for IndiaHikes: experiences connecting people to the mountains).",
       "People break the ice, learn new things about each other and find threads they didn't know connected them. They walk away with a new lens: every experience is a story in the making.",
     ],
-    card: "border border-line bg-panel text-cream",
+    card: "border border-line border-l-[6px] border-l-ember bg-panel text-cream",
     accent: "text-ember",
   },
   {
@@ -40,8 +40,8 @@ const offers: Offer[] = [
         text: "A good storyteller is a great listener. We'll do exercises to listen for stories around us: hold conversations, invite reflections, ask questions that help people open up, and hold space without judgement. It's a very collaborative experience where participants practice active listening and learn a lot about each other.",
       },
     ],
-    card: "bg-ember text-ink",
-    accent: "text-ink",
+    card: "border border-line border-l-[6px] border-l-sun bg-panel text-cream",
+    accent: "text-sun",
   },
   {
     title: "Talks and keynotes",
@@ -51,8 +51,8 @@ const offers: Offer[] = [
     text: [
       "Entertaining, relatable stories that make people realise they have stories too, and so does everyone around them. They inspire people to open windows into their world with the people around them.",
     ],
-    card: "bg-sun text-ink",
-    accent: "text-ink",
+    card: "border border-line border-l-[6px] border-l-ember bg-panel text-cream",
+    accent: "text-ember",
   },
   {
     title: "1:1 coaching",
@@ -62,7 +62,7 @@ const offers: Offer[] = [
     text: [
       "For a keynote, town hall or presentation where your words need to connect with the room. Together we find the stories that bring listeners with you and make your message land.",
     ],
-    card: "bg-panel text-cream border border-line",
+    card: "border border-line border-l-[6px] border-l-sun bg-panel text-cream",
     accent: "text-sun",
   },
 ];

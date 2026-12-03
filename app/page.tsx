@@ -12,7 +12,8 @@ const reasons = [
     lines: [
       "Looking back at moments from our lives as stories gives us perspective.",
     ],
-    card: "border border-line bg-panel text-cream",
+    card: "border border-line border-l-[6px] border-l-ember bg-panel text-cream",
+    titleColor: "text-ember",
   },
   {
     n: "02",
@@ -20,7 +21,8 @@ const reasons = [
     lines: [
       "When we tell a story from our lives, we often hear one in return.",
     ],
-    card: "bg-ember text-ink",
+    card: "border border-line border-l-[6px] border-l-sun bg-panel text-cream",
+    titleColor: "text-sun",
   },
   {
     n: "03",
@@ -28,7 +30,8 @@ const reasons = [
     lines: [
       "We develop our intuition for the craft by telling the stories we know best: our own.",
     ],
-    card: "bg-sun text-ink",
+    card: "border border-line border-l-[6px] border-l-ember bg-panel text-cream",
+    titleColor: "text-ember",
   },
 ];
 
@@ -145,7 +148,7 @@ export default function Home() {
           <div className="mt-8 grid gap-5 md:grid-cols-3">
             {reasons.map((r) => (
               <article key={r.n} className={`${r.card} rounded-xl p-7`}>
-                <h3 className="mb-2 font-display text-[22px] font-semibold leading-[1.25]">{r.title}</h3>
+                <h3 className={`mb-2 font-display text-[22px] font-semibold leading-[1.25] ${r.titleColor}`}>{r.title}</h3>
                 {r.lines.map((l, i) => (
                   <p key={i} className={i > 0 ? "mt-2" : undefined}>
                     {l}
