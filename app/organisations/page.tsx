@@ -55,10 +55,10 @@ const offers: Offer[] = [
     accent: "text-ink",
   },
   {
-    title: "1:1 coaching for leaders",
+    title: "1:1 coaching",
     length: "45-minute sessions",
     goodFor:
-      "Leaders preparing to speak, and speakers for your events.",
+      "Anyone preparing for a talk, presentation or big moment.",
     text: [
       "For a keynote, town hall or presentation where your words need to connect with the room. Together we find the stories that bring listeners with you and make your message land.",
     ],
