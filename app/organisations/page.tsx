@@ -47,7 +47,7 @@ const offers: Offer[] = [
     title: "Talks and keynotes",
     length: "5 to 40 minutes",
     goodFor:
-      "Kicking off offsites and onsites, DE&I events, community programmes, onboarding and orientations.",
+      "Offsites, DE&I events, community programmes, onboarding and orientations.",
     text: [
       "Entertaining, relatable stories that make people realise they have stories too, and so does everyone around them. They inspire people to open windows into their world with the people around them.",
     ],

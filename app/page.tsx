@@ -265,12 +265,12 @@ export default function Home() {
             </div>
             <div className="mt-7 flex flex-col items-start gap-4">
               <a
-                href="https://open.spotify.com/playlist/6PfJVXSECghFJgpD9IrrNf"
+                href="https://youtube.com/playlist?list=PLGOUwun4yemc&si=etSk-9pPNTKuh8mk"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-[46px] items-center rounded-md border-[1.5px] border-sun px-6 font-display text-[15px] font-semibold text-sun hover:bg-sun hover:text-ink"
               >
-                Listen to my stories
+                Hear my stories
               </a>
               <p className="text-[16px] text-muted">
                 Connect on{" "}
