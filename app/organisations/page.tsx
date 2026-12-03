@@ -152,7 +152,7 @@ export default function Organisations() {
                 Our stories connect us.
               </h1>
               <p className="mt-5 max-w-[560px] font-display text-[20px] font-light">
-                We create spaces for stories to emerge.
+                Everyone has stories to tell.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
