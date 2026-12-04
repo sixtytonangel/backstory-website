@@ -20,7 +20,7 @@ export const events: EventItem[] = [
     href: "https://www.eventbrite.com/e/hong-kong-stories-presents-done-and-dusted-tickets-2004274874102",
     img: "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189643441%2F179407172364%2F1%2Foriginal.20260726-151248?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ab471d23adf3336d0c2c94cdbee3eb75",
     alt: "Hong Kong Stories Done and Dusted event banner",
-    past: false,
+    past: true,
   },
   {
     date: "Sat 14 Nov 2026",

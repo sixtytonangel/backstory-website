@@ -254,11 +254,6 @@ export default function Home() {
                 I also co-run Hong Kong Stories, a non-profit organisation that hosts free workshops and
                 curates live shows.
               </p>
-              <p>
-                I have hosted over seventy workshops where we shaped stories. Some of them became a hit
-                on the stage, some of them energized conversations in office pantries and family living
-                rooms, many of them made someone feel seen.
-              </p>
               <p className="text-muted">
                 Before this, I spent a decade in finance and tech at Goldman Sachs and Airdev.
               </p>
