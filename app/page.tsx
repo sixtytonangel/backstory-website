@@ -106,7 +106,7 @@ export default function Home() {
                   href="#programs"
                   className="inline-flex min-h-[48px] items-center rounded-md bg-ember px-6 font-display text-[15px] font-semibold text-ink transition-opacity hover:opacity-90"
                 >
-                  Explore Programs
+                  View Programs
                 </a>
                 <a
                   href="/events"
