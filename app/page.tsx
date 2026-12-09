@@ -251,7 +251,7 @@ export default function Home() {
                 and develop strong storytelling instincts.
               </p>
               <p>
-                I also co-run Hong Kong Stories, a non-profit organisation that hosts free workshops and
+                I also co-run Hong Kong Stories, a non-profit organisation that hosts community workshops and
                 curates live shows.
               </p>
               <p className="text-muted">
