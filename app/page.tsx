@@ -96,7 +96,7 @@ export default function Home() {
           <div className="relative mx-auto flex max-w-[1200px] flex-wrap items-center gap-12 px-4 pb-20 pt-12 sm:px-6 md:pb-24 md:pt-16">
             <div className="min-w-0 flex-[1_1_440px]">
               <h1 className="font-display text-[34px] font-semibold leading-[1.12] tracking-[-0.02em] sm:text-[42px]">
-                Experience the joy of sharing personal stories
+                Experience the joy of sharing stories from your life
               </h1>
               <p className="mt-4 font-display text-[19px] font-light leading-[1.4] sm:text-[20px]">
                 and become a better storyteller along the way

@@ -18,7 +18,7 @@ const sourceSans = Source_Sans_3({
 export const metadata: Metadata = {
   title: "Backstory: personal storytelling with Niharika Aggarwal",
   description:
-    "Experience the joy of sharing personal stories and become a better storyteller along the way. Story circles, workshops and talks for organisations, schools and communities in Hong Kong.",
+    "Experience the joy of sharing stories from your life and become a better storyteller along the way. Story circles, workshops and talks for organisations, schools and communities in Hong Kong.",
   openGraph: {
     title: "Backstory: personal storytelling with Niharika Aggarwal",
     description:
